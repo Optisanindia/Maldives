@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Paradise - Maldives Tourism</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating Icons Background -->
+    <div class="floating-icons-container"></div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-background">
+            <img src="https://images.unsplash.com/photo-1620483829646-8fb1d8162108?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1920" alt="Maldives Overwater Villa" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <!-- Floating Tropical Icons -->
+        <div class="tropical-icons">
+            <span class="tropical-icon" style="left: 15%; top: 25%;">🌴</span>
+            <span class="tropical-icon" style="left: 85%; top: 20%;">🏝️</span>
+            <span class="tropical-icon" style="left: 10%; top: 60%;">🐠</span>
+            <span class="tropical-icon" style="left: 80%; top: 70%;">🐬</span>
+            <span class="tropical-icon" style="left: 20%; top: 80%;">🍹</span>
+        </div>
+        
+        <div class="hero-content container">
+            <div class="text-center">
+                <h1 class="hero-title" data-aos="fade-up">
+                    Discover<br>
+                    <span class="gradient-text">Paradise</span>
+                </h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">Maldives Awaits</p>
+                
+                <div class="hero-tags" data-aos="fade-up" data-aos-delay="400">
+                    <span class="tag">✨ Luxury</span>
+                    <span class="tag">🌊 Adventure</span>
+                    <span class="tag">💑 Romance</span>
+                </div>
+                
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="600">
+                    <button class="btn btn-gradient btn-lg pulse-btn">✨ Explore Resorts</button>
+                    <button class="btn btn-outline-light btn-lg">🌊 Plan Your Trip</button>
+                    <button class="btn btn-fire btn-lg pulse-btn">🔥 Book Now</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Visit Maldives Section -->
+    <section id="why-maldives" class="why-maldives-section">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <div class="d-inline-flex align-items-center gap-3 mb-4">
+                    <span class="section-emoji">🏝️</span>
+                    <h2 class="section-title gradient-text-cyan">Why Visit Maldives?</h2>
+                    <span class="section-emoji">🌺</span>
+                </div>
+                <p class="section-subtitle">Discover what makes the Maldives the world's most coveted tropical paradise</p>
+            </div>
+            
+            <div class="row g-4" id="reasons-grid">
+                <!-- Reasons will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences Section -->
+    <section id="experiences" class="experiences-section">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <div class="d-inline-flex align-items-center gap-3 mb-4">
+                    <span class="section-emoji">🌊</span>
+                    <h2 class="section-title text-white">
+                        Unforgettable<br>
+                        <span class="gradient-text-light">Experiences</span>
+                    </h2>
+                    <span class="section-emoji">✨</span>
+                </div>
+                <p class="section-subtitle text-white">Adventure awaits in every corner of paradise</p>
+            </div>
+            
+            <div class="carousel-container" data-aos="fade-up">
+                <div class="experiences-carousel" id="experiences-carousel">
+                    <!-- Experiences will be loaded via JavaScript -->
+                </div>
+                <button class="carousel-btn carousel-prev" id="exp-prev">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn carousel-next" id="exp-next">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="carousel-dots" id="exp-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accommodations Section -->
+    <section id="accommodations" class="accommodations-section">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <div class="d-inline-flex align-items-center gap-3 mb-4">
+                    <span class="section-emoji">🏨</span>
+                    <h2 class="section-title gradient-text-cyan">
+                        Luxury<br>Accommodations
+                    </h2>
+                    <span class="section-emoji">✨</span>
+                </div>
+                <p class="section-subtitle">From overwater villas to private islands, find your perfect paradise</p>
+            </div>
+            
+            <div class="filter-buttons text-center mb-5" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="All">All</button>
+                <button class="filter-btn" data-filter="Overwater Villas">Overwater Villas</button>
+                <button class="filter-btn" data-filter="Private Islands">Private Islands</button>
+                <button class="filter-btn" data-filter="Luxury Resorts">Luxury Resorts</button>
+                <button class="filter-btn" data-filter="Eco-Friendly">Eco-Friendly</button>
+            </div>
+            
+            <div class="row g-4" id="accommodations-grid">
+                <!-- Accommodations will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <div class="d-inline-flex align-items-center gap-3 mb-4">
+                    <span class="section-emoji">📸</span>
+                    <h2 class="section-title text-white">
+                        Paradise<br>
+                        <span class="gradient-text-light">Gallery</span>
+                    </h2>
+                    <span class="section-emoji">🌺</span>
+                </div>
+                <p class="section-subtitle text-white">Immerse yourself in the breathtaking beauty of the Maldives</p>
+            </div>
+            
+            <div class="gallery-grid" id="gallery-grid" data-aos="fade-up">
+                <!-- Gallery items will be loaded via JavaScript -->
+            </div>
+            
+            <div class="text-center mt-4" data-aos="fade-up">
+                <p class="text-white mb-3">✨ Click any image to explore in full detail</p>
+                <div class="d-flex justify-content-center align-items-center gap-2 text-cyan-light">
+                    <span class="float-emoji">🌊</span>
+                    <span class="small">Swipe through paradise</span>
+                    <span class="float-emoji">🏝️</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Lightbox Modal -->
+        <div class="lightbox-modal" id="lightbox-modal">
+            <button class="lightbox-close" id="lightbox-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <img src="" alt="Gallery Image" id="lightbox-img">
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <div class="d-inline-flex align-items-center gap-3 mb-4">
+                    <span class="section-emoji">💬</span>
+                    <h2 class="section-title gradient-text-cyan">
+                        What Our<br>Guests Say
+                    </h2>
+                    <span class="section-emoji">🌟</span>
+                </div>
+                <p class="section-subtitle">Real stories from travelers who discovered paradise</p>
+            </div>
+            
+            <div class="row g-4" id="testimonials-grid">
+                <!-- Testimonials will be loaded via JavaScript -->
+            </div>
+            
+            <div class="text-center mt-5" data-aos="fade-up">
+                <div class="cta-box">
+                    <div class="d-flex justify-content-center align-items-center gap-2 mb-3">
+                        <span class="rotate-emoji">⭐</span>
+                        <h3 class="gradient-text-cyan">Join 50,000+ Happy Travelers</h3>
+                        <span class="rotate-emoji-reverse">✨</span>
+                    </div>
+                    <p class="mb-4">Ready to create your own unforgettable memories in paradise?</p>
+                    <button class="btn btn-gradient btn-lg pulse-btn">Share Your Story ✍️</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plan Your Trip Section -->
+    <section id="plan-trip" class="plan-trip-section">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <div class="d-inline-flex align-items-center gap-3 mb-4">
+                    <span class="section-emoji rotate-emoji">🌏</span>
+                    <h2 class="section-title text-white">
+                        Your Maldives Journey<br>
+                        <span class="gradient-text-light">Starts Here</span>
+                    </h2>
+                    <span class="section-emoji rotate-emoji-reverse">✨</span>
+                </div>
+                
+                <div class="limited-offer mb-4" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fas fa-sparkles"></i>
+                    <span>Limited Slots - Book Now!</span>
+                    <i class="fas fa-sparkles"></i>
+                </div>
+                
+                <p class="section-subtitle text-white">Choose your perfect package and let us create memories that last a lifetime</p>
+            </div>
+            
+            <div class="row g-5" data-aos="fade-up">
+                <div class="col-lg-6">
+                    <h3 class="text-white mb-4">
+                        <i class="fas fa-heart text-pink"></i> Choose Your Adventure
+                    </h3>
+                    <div id="packages-list">
+                        <!-- Packages will be loaded via JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <h3 class="text-white mb-4">
+                        <i class="fas fa-camera text-cyan"></i> Book Your Paradise
+                    </h3>
+                    <div class="booking-form-card">
+                        <form id="booking-form">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label text-white">First Name</label>
+                                    <input type="text" class="form-control glass-input" placeholder="John" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label text-white">Last Name</label>
+                                    <input type="text" class="form-control glass-input" placeholder="Doe" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label text-white">Email Address</label>
+                                    <input type="email" class="form-control glass-input" placeholder="john@example.com" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label text-white">
+                                        <i class="fas fa-calendar"></i> Check-in Date
+                                    </label>
+                                    <input type="date" class="form-control glass-input" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label text-white">
+                                        <i class="fas fa-users"></i> Guests
+                                    </label>
+                                    <select class="form-select glass-input">
+                                        <option>1 Guest</option>
+                                        <option>2 Guests</option>
+                                        <option>3 Guests</option>
+                                        <option>4 Guests</option>
+                                        <option>5+ Guests</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label text-white">
+                                        <i class="fas fa-map-pin"></i> Preferred Resort Area
+                                    </label>
+                                    <select class="form-select glass-input">
+                                        <option>North Malé Atoll</option>
+                                        <option>South Malé Atoll</option>
+                                        <option>Ari Atoll</option>
+                                        <option>Baa Atoll</option>
+                                        <option>Noonu Atoll</option>
+                                    </select>
+                                </div>
+                                <div class="col-12" id="selected-package-display" style="display: none;">
+                                    <div class="selected-package-box">
+                                        <div class="d-flex align-items-center gap-2 mb-2">
+                                            <i class="fas fa-sparkles"></i>
+                                            <span class="small">Selected Package</span>
+                                        </div>
+                                        <div class="package-name"></div>
+                                    </div>
+                                </div>
+                                <div class="col-12 pt-3">
+                                    <button type="submit" class="btn btn-gradient btn-lg w-100 book-btn">
+                                        <span class="rotate-emoji">✨</span>
+                                        Book My Dream Trip
+                                        <span class="rotate-emoji-reverse">🌴</span>
+                                    </button>
+                                </div>
+                                <div class="col-12">
+                                    <p class="text-center text-cyan-light small mb-0">
+                                        🔒 Secure booking • 💳 Flexible payment options • 🎯 Best price guarantee
+                                    </p>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p class="mb-2">© 2025 Maldives Tourism. All rights reserved.</p>
+            <p class="small text-muted">Discover Paradise • Live the Dream • Create Memories</p>
+            <div class="social-links mt-3">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
